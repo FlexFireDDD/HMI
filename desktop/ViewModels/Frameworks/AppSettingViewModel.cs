@@ -11,7 +11,7 @@ namespace desktop.ViewModels;
 [Division(nameof(Frameworks))]
 public class AppSettingViewModel : BaseViewModel
 {
-    private readonly IAppSettingService _logService;
+    private readonly IAppSettingService _appSettingService;
 
     private int _pageSize = 10;
     public int PageSize
@@ -58,9 +58,9 @@ public class AppSettingViewModel : BaseViewModel
     public RelayCommand NextPageCommand { get; }
     public RelayCommand PreviousPageCommand { get; }
 
-    public AppSettingViewModel(IAppSettingService logService)
+    public AppSettingViewModel(IAppSettingService appSettingService)
     {
-        _logService = logService;
+        _appSettingService = appSettingService;
         AllDatas = new ObservableCollection<AppSetting>();
         CurDatas = new ObservableCollection<AppSetting>();
 
@@ -73,7 +73,7 @@ public class AppSettingViewModel : BaseViewModel
 
     private async Task LoadList()
     {
-        var allDatas = await _logService.GetListAsync();
+        var allDatas = await _appSettingService.GetListAsync();
         AllDatas.Clear();
         if (allDatas != null && allDatas.Any())
         {

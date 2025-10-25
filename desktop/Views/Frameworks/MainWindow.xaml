@@ -1,7 +1,8 @@
 ﻿<Window x:Class="desktop.Views.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:hc="https://handyorg.github.io/handycontrol"
-        xmlns:bvs="clr-namespace:desktop.Views.Businesses" Title="Contact Manager" WindowStartupLocation="CenterScreen"
-        ResizeMode="CanResize" WindowState="Maximized" Background="White" WindowStyle="ThreeDBorderWindow">
+        xmlns:behaviors="clr-namespace:desktop.Behaviors" xmlns:bvs="clr-namespace:desktop.Views.Businesses"
+        Title="Contact Manager" WindowStartupLocation="CenterScreen" ResizeMode="CanResize" WindowState="Maximized"
+        Background="White" WindowStyle="ThreeDBorderWindow">
 
     <Grid Margin="5">
         <Grid.RowDefinitions>
@@ -13,15 +14,21 @@
             <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
-        <Border Name="ToolBar">
-            <StackPanel>
-                <StackPanel Orientation="Horizontal">
-                    <ToggleButton x:Name="LSDBtn" IsChecked="{Binding IsOpen,ElementName=LeftSideDrawer}">左边栏</ToggleButton>
-                    <Button x:Name="LogBtn" Command="{Binding NavigateToHistoryCommand}">历史日志</Button>
-                </StackPanel>
-                <hc:Divider LineStrokeThickness="2" LineStroke="{DynamicResource DarkOpacityBrush}" Margin="0 5 0 0" />
-            </StackPanel>
-        </Border>
+        <Grid Name="ToolBar">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <TabControl Margin="0 5 0 0" Style="{StaticResource TabControlInLine}" HorizontalAlignment="Left">
+                <TabItem Header="左边栏" behaviors:TabItemCommandBehavior.Command="{Binding ShowLeftSideDrawerCommand}"
+                        behaviors:TabItemCommandBehavior.CommandParameter="{x:Reference LeftSideDrawer}" />
+                <TabItem Header="历史日志" behaviors:TabItemCommandBehavior.Command="{Binding NavigateToHistoryCommand}" />
+                <TabItem Header="软件设置" behaviors:TabItemCommandBehavior.Command="{Binding NavigateToAppSettingCommand}" />
+
+            </TabControl>
+            <hc:Divider Grid.Row="1" LineStrokeThickness="2" LineStroke="{DynamicResource DarkOpacityBrush}"
+                    Margin="0 5 0 0" />
+        </Grid>
 
         <hc:Drawer Name="LeftSideDrawer" Dock="Left" ShowMode="Push">
             <Grid Background="#E0E0E0">

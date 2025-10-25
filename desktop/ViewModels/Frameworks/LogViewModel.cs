@@ -5,6 +5,7 @@ using desktop.ViewModels.Base;
 using HandyControl.Controls;
 using System.Collections.ObjectModel;
 using System.IO;
+using System.Text;
 
 namespace desktop.ViewModels;
 
@@ -50,9 +51,9 @@ public class LogViewModel : BaseViewModel
         }
     }
 
-    public ObservableCollection<Log> AllSettings { get; set; }
+    public ObservableCollection<Log> AllDatas { get; set; }
 
-    public ObservableCollection<Log> Settings { get; set; }
+    public ObservableCollection<Log> CurDatas { get; set; }
 
     public RelayCommand<object> ExportToCSVCommand { get; }
     public RelayCommand NextPageCommand { get; }
@@ -61,8 +62,8 @@ public class LogViewModel : BaseViewModel
     public LogViewModel(ILogService logService)
     {
         _logService = logService;
-        AllSettings = new ObservableCollection<Log>();
-        Settings = new ObservableCollection<Log>();
+        AllDatas = new ObservableCollection<Log>();
+        CurDatas = new ObservableCollection<Log>();
 
         NextPageCommand = new RelayCommand(NextPage, () => CurrentPage < TotalPages);
         PreviousPageCommand = new RelayCommand(PreviousPage, () => CurrentPage > 1);
@@ -74,24 +75,26 @@ public class LogViewModel : BaseViewModel
     private async Task LoadList()
     {
         var logs = await _logService.GetListAsync();
-        AllSettings.Clear();
+
         if (logs != null && logs.Any())
         {
+            logs = logs.OrderByDescending(log => log.OccurredTime).ToList();
+            AllDatas.Clear();
             foreach (var log in logs)
             {
-                AllSettings.Add(log);
+                AllDatas.Add(log);
             }
         }
-        TotalPages = AllSettings.Count <= 0 ? 1 : (int)Math.Ceiling((double)AllSettings.Count / _pageSize);
+        TotalPages = AllDatas.Count <= 0 ? 1 : (int)Math.Ceiling((double)AllDatas.Count / _pageSize);
     }
 
     private void Update()
     {
-        Settings.Clear();
-        var items = AllSettings.Skip((_currentPage - 1) * _pageSize).Take(_pageSize);
+        CurDatas.Clear();
+        var items = AllDatas.Skip((_currentPage - 1) * _pageSize).Take(_pageSize);
         foreach (var item in items)
         {
-            Settings.Add(item);
+            CurDatas.Add(item);
         }
     }
 
@@ -120,14 +123,29 @@ public class LogViewModel : BaseViewModel
             if (!Directory.Exists(directory)) Directory.CreateDirectory(directory);
             var filePath = Path.Combine(directory, $"{DateTime.Now:yyyyMMdd_HHmmss}.csv");
             bool isAppend = !File.Exists(filePath);
-            using var writer = new StreamWriter(filePath, true);
 
-            if (isAppend)
+            if (OperatingSystem.IsWindows())
             {
-                writer.WriteLine(ExportHelper.GetCSVHeader<Log>());
-            }
+                using var writer = new StreamWriter(filePath, true, new UTF8Encoding(true));
+                if (isAppend)
+                {
+                    var header = ExportHelper.GetCSVHeader<Log>();
+                    writer.WriteLine(header);
+                }
 
-            writer.Write(fileContent);
+                writer.Write(fileContent);
+            }
+            else
+            {
+                using var writer = new StreamWriter(filePath, true);
+                if (isAppend)
+                {
+                    var header = ExportHelper.GetCSVHeader<Log>();
+                    writer.WriteLine(header);
+                }
+
+                writer.Write(fileContent);
+            }
 
             Growl.Success($"当前页面内容已保存到文件{filePath}");
         }

@@ -66,7 +66,7 @@ public partial class App : Application
         services.AddTransient<StatusPotsViewModel>();
         services.AddTransient<LoginViewModel>();
         services.AddTransient<LogViewModel>();
-        services.AddTransient<AppSettingViewModel>();
+        services.AddSingleton<AppSettingViewModel>();
 
         services.AddTransient<CustomDialog>();
         services.AddTransient<ContactListView>();

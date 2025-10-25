@@ -15,11 +15,12 @@ public static class ExportHelper
             return csvHeader;
         }
 
-        var exportProps = typeof(T).GetType()
-            .GetProperties(BindingFlags.Public)
+        var exportProps = typeof(T).GetProperties()
             .Where(p => p.GetCustomAttribute<ExportIndexAttribute>() is not null)
             .Select(p => (p.Name, p.GetCustomAttribute<ExportIndexAttribute>()!.Index))
-            .OrderBy(a => a.Index).ToList();
+            .OrderBy(a => a.Index)
+            .Select(a => a.Name)
+            .ToList();
         var header = string.Join(',', exportProps);
         CSVHeaderCache[typeof(T)] = header;
         return header;

@@ -4,6 +4,7 @@ using desktop.ViewModels.Businesses;
 using desktop.ViewModels.Frameworks;
 using desktop.Views.Businesses;
 using HandyControl.Controls;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Identity.Client;
 using System.Windows;
@@ -26,30 +27,32 @@ public partial class MainWindow : Window
 
     private async void MainWindow_Loaded(object sender, RoutedEventArgs e)
     {
-        //TODO:启动时检查更新，待测试
-        var curVersion = await App.ServiceProvider.GetRequiredService<IAppVersionService>().GetCurrentVersion();
-        try
+        if (App.Configuration.GetValue("UpdateConfig:EnableDetectUpdate", false))
         {
-            var serverVersion = await UpdateHelper.GetServerVersionAsync(); // 从服务器获取版本号
-            if (serverVersion != curVersion &&
-                MessageBox.Show("有新版本可用，是否更新？", "更新", MessageBoxButton.YesNo) == MessageBoxResult.Yes)
+            //TODO:启动时检查更新，待测试
+            var curVersion = await App.ServiceProvider.GetRequiredService<IAppVersionService>().GetCurrentVersion();
+            try
             {
-                // 下载更新
-                await UpdateHelper.DownloadUpdateAsync();
-                // 安装更新
-                UpdateHelper.InstallUpdate(Application.Current);
+                var serverVersion = await UpdateHelper.GetServerVersionAsync(); // 从服务器获取版本号
+                if (serverVersion != curVersion &&
+                    MessageBox.Show("有新版本可用，是否更新？", "更新", MessageBoxButton.YesNo) == MessageBoxResult.Yes)
+                {
+                    // 下载更新
+                    await UpdateHelper.DownloadUpdateAsync();
+                    // 安装更新
+                    UpdateHelper.InstallUpdate(Application.Current);
+                }
             }
-        }
-        catch (Exception ex)
-        {
-            var msg = $"更新失败：{ex.Message}";
-            Growl.Error(msg, "GlobalMsg");
-            await _logService.CreateAsync(Models.Frameworks.Log.Create(msg, "GlobalMsg", LogLevel.Error));
+            catch (Exception ex)
+            {
+                var msg = $"更新失败：{ex.Message}";
+                Growl.Error(msg, "GlobalMsg");
+                await _logService.CreateAsync(Models.Frameworks.Log.Create(msg, "GlobalMsg", LogLevel.Error));
+            }
         }
 
         Growl.Info("主界面加载完成", "GlobalMsg");
         await _logService.CreateAsync(Models.Frameworks.Log.Create("主界面加载完成", "GlobalMsg", LogLevel.Info));
-        await Task.CompletedTask;
     }
 
     private void OpenDialog(object sender, RoutedEventArgs routedEventArgs)

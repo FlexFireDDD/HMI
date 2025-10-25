@@ -38,7 +38,7 @@ public class AddContactViewModel : BaseViewModel
         }
 
         //var rows = Enumerable.Range(0, 100).Select(t => new Contact { Name = $"Name {t}", Phone = $"123-456-{t:D4}", Email = $"email{t}@example.com" });
-        //await _logService.CreateListAndReturnPksAsync<int>(rows.ToList());
+        //await _appSettingService.CreateListAndReturnPksAsync<int>(rows.ToList());
 
     }
 }

@@ -2,6 +2,7 @@
 using desktop.Services.IServices.Frameworks;
 using desktop.ViewModels.Base;
 using desktop.ViewModels.Businesses;
+using HandyControl.Controls;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace desktop.ViewModels.Frameworks;
@@ -14,6 +15,8 @@ public class MainViewModel : BaseViewModel
     public RelayCommand NavigateToStatusPotsCommand { get; }
     public RelayCommand NavigateToLoginCommand { get; }
     public RelayCommand NavigateToHistoryCommand { get; }
+    public RelayCommand NavigateToAppSettingCommand { get; }
+    public RelayCommand<Drawer> ShowLeftSideDrawerCommand { get; }
 
     public StatusPotsViewModel StatusPotsViewModel
     {
@@ -42,9 +45,15 @@ public class MainViewModel : BaseViewModel
         NavigateToStatusPotsCommand = new RelayCommand(navigationService.NavigateTo<StatusPotsViewModel>);
         NavigateToLoginCommand = new RelayCommand(navigationService.NavigateTo<LoginViewModel>);
         NavigateToHistoryCommand = new RelayCommand(navigationService.NavigateTo<LogViewModel>);
-
+        NavigateToAppSettingCommand = new RelayCommand(navigationService.NavigateTo<AppSettingViewModel>);
+        ShowLeftSideDrawerCommand = new RelayCommand<Drawer>(ShowLeftSideDrawer);
 
         navigationService.OnViewModelChanged += viewModel => CurrentViewModel = viewModel;
         navigationService.NavigateTo<ContactListViewModel>();
+    }
+
+    private void ShowLeftSideDrawer(Drawer drawer)
+    {
+        drawer.IsOpen = !drawer.IsOpen;
     }
 }

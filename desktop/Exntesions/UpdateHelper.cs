@@ -11,7 +11,7 @@ public static class UpdateHelper
 {
     public static async Task<string> GetServerVersionAsync()
     {
-        var serverUrl = App.Configuration.GetValue("GetServerVersionUrl", "http://example.com/version.txt");
+        var serverUrl = App.Configuration.GetValue("UpdateConfig:GetServerVersionUrl", "http://example.com/version.txt");
         using var client = new HttpClient();
         var serverVersionDto = await client.GetFromJsonAsync<ServerVersionDto>(serverUrl);
         return serverVersionDto is null ? "" : serverVersionDto.Version;
@@ -19,7 +19,7 @@ public static class UpdateHelper
 
     public static async Task DownloadUpdateAsync()
     {
-        var serverUrl = App.Configuration.GetValue("DownloadUpdateZipUrl", "http://example.com/update.zip");
+        var serverUrl = App.Configuration.GetValue("UpdateConfig:DownloadUpdateZipUrl", "http://example.com/update.zip");
         using var client = new HttpClient();
         var response = await client.GetAsync(serverUrl);
         await using var fs = new FileStream("update.zip", FileMode.Create);
