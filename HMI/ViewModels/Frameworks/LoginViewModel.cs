@@ -1,9 +1,9 @@
 ﻿using desktop.Exntesions;
 using desktop.ViewModels.Base;
 
-namespace desktop.ViewModels.Businesses;
+namespace desktop.ViewModels.Frameworks;
 
-[Division(nameof(Businesses))]
+[Division(nameof(Frameworks))]
 public class LoginViewModel : BaseViewModel
 {
     

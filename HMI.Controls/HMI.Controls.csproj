@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Drawer\" />
+    <Folder Include="PaginationBar\" />
   </ItemGroup>
 
 </Project>
