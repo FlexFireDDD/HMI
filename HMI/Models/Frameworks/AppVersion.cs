@@ -2,10 +2,10 @@
 using HMI.Models.Base;
 using SqlSugar;
 
-namespace HMI.Models;
+namespace HMI.Models.Frameworks;
 
 [SugarTable("AppVersion")]
-[DatabaseConfigId("Test")]
+[DatabaseConfigId("Sys")]
 public class AppVersion : BaseEntity
 {
     public string Version { get; set; } = string.Empty;

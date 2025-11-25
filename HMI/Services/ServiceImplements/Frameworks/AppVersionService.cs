@@ -1,7 +1,7 @@
 ﻿using System.IO;
 using System.Text.Json;
 using HMI.DataAccess.Repository;
-using HMI.Models;
+using HMI.Models.Frameworks;
 using HMI.Services.Base;
 using HMI.Services.IServices.Frameworks;
 using Microsoft.IdentityModel.Tokens;

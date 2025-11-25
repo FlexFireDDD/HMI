@@ -1,4 +1,4 @@
-﻿using HMI.Models;
+﻿using HMI.Models.Frameworks;
 using Microsoft.Extensions.Configuration;
 using System.Diagnostics;
 using System.IO;
