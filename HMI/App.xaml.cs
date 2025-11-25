@@ -1,4 +1,4 @@
-﻿using HMI.DataAccess.Repository;
+using HMI.DataAccess.Repository;
 using HMI.DataAccess.UnitOfWork;
 using HMI.Exntesions;
 using HMI.Models.Base;

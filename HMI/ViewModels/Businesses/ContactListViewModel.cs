@@ -1,4 +1,4 @@
-﻿using System.Collections.ObjectModel;
+using System.Collections.ObjectModel;
 using System.IO;
 using HMI.Exntesions;
 using HMI.Models;
@@ -115,7 +115,7 @@ public class ContactListViewModel : BaseViewModel
         }
     }
 
-    private static void ExportToCSV(object list)
+    public override void ExportToCSV(object list)
     {
         if (list is ObservableCollection<Contact> _contacts && _contacts.Count > 0)
         {

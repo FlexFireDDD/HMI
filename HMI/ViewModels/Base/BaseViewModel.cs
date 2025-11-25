@@ -19,4 +19,9 @@ public class BaseViewModel : INotifyPropertyChanged
         OnPropertyChanged(propertyName);
         return true;
     }
+
+    public virtual void ExportToCSV(object list)
+    {
+        throw new NotImplementedException();
+    }
 }
