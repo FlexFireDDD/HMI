@@ -1,8 +1,8 @@
-﻿using desktop.Exntesions;
-using desktop.Services.IServices.Frameworks;
-using desktop.ViewModels.Businesses;
-using desktop.ViewModels.Frameworks;
-using desktop.Views.Businesses;
+﻿using HMI.Exntesions;
+using HMI.Services.IServices.Frameworks;
+using HMI.ViewModels.Businesses;
+using HMI.ViewModels.Frameworks;
+using HMI.Views.Businesses;
 using HandyControl.Controls;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -12,7 +12,7 @@ using System.Windows.Controls;
 using MessageBox = HandyControl.Controls.MessageBox;
 using Window = System.Windows.Window;
 
-namespace desktop.Views;
+namespace HMI.Views;
 
 public partial class MainWindow : Window
 {

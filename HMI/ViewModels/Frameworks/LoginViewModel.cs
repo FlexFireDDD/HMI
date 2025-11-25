@@ -1,7 +1,7 @@
-﻿using desktop.Exntesions;
-using desktop.ViewModels.Base;
+﻿using HMI.Exntesions;
+using HMI.ViewModels.Base;
 
-namespace desktop.ViewModels.Frameworks;
+namespace HMI.ViewModels.Frameworks;
 
 [Division(nameof(Frameworks))]
 public class LoginViewModel : BaseViewModel

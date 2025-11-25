@@ -1,6 +1,6 @@
-﻿using desktop.Exntesions;
+﻿using HMI.Exntesions;
 
-namespace desktop.ViewModels.Businesses;
+namespace HMI.ViewModels.Businesses;
 
 [Division(nameof(Businesses))]
 public class ContactViewModel

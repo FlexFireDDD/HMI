@@ -1,8 +1,8 @@
 ﻿using System.Windows.Controls;
-using desktop.ViewModels.Businesses;
+using HMI.ViewModels.Businesses;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace desktop.Views.Businesses;
+namespace HMI.Views.Businesses;
 
 public partial class AddContactView : UserControl
 {

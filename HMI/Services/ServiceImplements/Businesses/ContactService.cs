@@ -1,9 +1,9 @@
-﻿using desktop.DataAccess.Repository;
-using desktop.Models;
-using desktop.Services.Base;
-using desktop.Services.IServices.Businesses;
+﻿using HMI.DataAccess.Repository;
+using HMI.Models;
+using HMI.Services.Base;
+using HMI.Services.IServices.Businesses;
 
-namespace desktop.Services.ServiceImplements.Businesses;
+namespace HMI.Services.ServiceImplements.Businesses;
 
 public class ContactService : BaseService<Contact>, IContactService
 {

@@ -1,8 +1,8 @@
-﻿using desktop.Models.Base;
+﻿using HMI.Models.Base;
 using System.Collections.Concurrent;
 using System.Reflection;
 
-namespace desktop.Exntesions;
+namespace HMI.Exntesions;
 
 public static class ExportHelper
 {

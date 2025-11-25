@@ -2,7 +2,7 @@
 using System.Windows.Controls;
 using System.Windows.Input;
 
-namespace desktop.Behaviors;
+namespace HMI.Behaviors;
 
 public static class TabItemCommandBehavior
 {

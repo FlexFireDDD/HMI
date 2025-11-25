@@ -1,7 +1,7 @@
-﻿<UserControl x:Class="desktop.Views.Businesses.AddContactView"
+﻿<UserControl x:Class="HMI.Views.Businesses.AddContactView"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:viewModels="clr-namespace:desktop.ViewModels" Margin="0 5" Background="#E0E0E0">
+    xmlns:viewModels="clr-namespace:HMI.ViewModels" Margin="0 5" Background="#E0E0E0">
 
     <Grid Margin="5">
         <Grid.RowDefinitions>

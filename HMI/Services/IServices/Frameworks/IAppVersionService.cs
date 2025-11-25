@@ -1,7 +1,7 @@
-﻿using desktop.Models;
-using desktop.Services.Base;
+﻿using HMI.Models;
+using HMI.Services.Base;
 
-namespace desktop.Services.IServices.Frameworks;
+namespace HMI.Services.IServices.Frameworks;
 
 public interface IAppVersionService : IBaseService<AppVersion>
 {

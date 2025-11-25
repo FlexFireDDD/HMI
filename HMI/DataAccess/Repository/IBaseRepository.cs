@@ -1,7 +1,7 @@
 ﻿using SqlSugar;
 using System.Linq.Expressions;
 
-namespace desktop.DataAccess.Repository;
+namespace HMI.DataAccess.Repository;
 
 public interface IBaseRepository<T> where T : class
 {

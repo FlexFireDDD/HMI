@@ -1,7 +1,7 @@
-﻿using desktop.Models.Frameworks;
-using desktop.Services.Base;
+﻿using HMI.Models.Frameworks;
+using HMI.Services.Base;
 
-namespace desktop.Services.IServices.Frameworks;
+namespace HMI.Services.IServices.Frameworks;
 
 public interface IAppSettingService : IBaseService<AppSetting>
 {

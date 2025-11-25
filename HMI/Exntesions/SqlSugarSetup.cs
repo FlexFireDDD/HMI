@@ -5,7 +5,7 @@ using Microsoft.Extensions.Options;
 using Serilog;
 using SqlSugar;
 
-namespace desktop.Exntesions;
+namespace HMI.Exntesions;
 
 public static class SqlSugarSetup
 {

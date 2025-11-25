@@ -1,10 +1,10 @@
-﻿using desktop.ViewModels;
+﻿using HMI.ViewModels;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using System.Windows;
 using System.Windows.Controls;
 
-namespace desktop.Views.Frameworks;
+namespace HMI.Views.Frameworks;
 
 public partial class AppSettingView : UserControl
 {

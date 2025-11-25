@@ -2,7 +2,7 @@
 using System.Windows;
 using System.Windows.Data;
 
-namespace desktop.ViewModels.Converters;
+namespace HMI.ViewModels.Converters;
 
 public class LengthToVisibilityConverter : IValueConverter
 {

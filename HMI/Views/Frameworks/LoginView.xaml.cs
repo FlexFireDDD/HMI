@@ -1,8 +1,8 @@
 ﻿using System.Windows.Controls;
-using desktop.ViewModels.Frameworks;
+using HMI.ViewModels.Frameworks;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace desktop.Views.Frameworks;
+namespace HMI.Views.Frameworks;
 
 public partial class LoginView : UserControl
 {

@@ -2,7 +2,7 @@
 using System.Windows;
 using System.Windows.Controls;
 
-namespace desktop.Behaviors;
+namespace HMI.Behaviors;
 
 public class HighlighterBehavior
 {

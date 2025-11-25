@@ -1,10 +1,10 @@
 ﻿using System.Linq.Expressions;
 using System.Reflection;
-using desktop.DataAccess.UnitOfWork;
-using desktop.Exntesions;
+using HMI.DataAccess.UnitOfWork;
+using HMI.Exntesions;
 using SqlSugar;
 
-namespace desktop.DataAccess.Repository;
+namespace HMI.DataAccess.Repository;
 
 public class BaseRepository<T> : IBaseRepository<T> where T : class, new()
 {

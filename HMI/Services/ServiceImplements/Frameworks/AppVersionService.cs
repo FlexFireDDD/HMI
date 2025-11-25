@@ -1,13 +1,13 @@
 ﻿using System.IO;
 using System.Text.Json;
-using desktop.DataAccess.Repository;
-using desktop.Models;
-using desktop.Services.Base;
-using desktop.Services.IServices.Frameworks;
+using HMI.DataAccess.Repository;
+using HMI.Models;
+using HMI.Services.Base;
+using HMI.Services.IServices.Frameworks;
 using Microsoft.IdentityModel.Tokens;
 using Newtonsoft.Json;
 
-namespace desktop.Services.ServiceImplements.Frameworks;
+namespace HMI.Services.ServiceImplements.Frameworks;
 
 public class AppVersionService : BaseService<AppVersion>, IAppVersionService
 {

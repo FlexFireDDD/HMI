@@ -1,7 +1,7 @@
-﻿using desktop.Exntesions;
-using desktop.ViewModels.Base;
+﻿using HMI.Exntesions;
+using HMI.ViewModels.Base;
 
-namespace desktop.ViewModels.Businesses;
+namespace HMI.ViewModels.Businesses;
 
 [Division(nameof(Businesses))]
 public class CustomDialogViewModel : BaseViewModel

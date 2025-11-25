@@ -1,8 +1,8 @@
-﻿using desktop.DataAccess.Repository;
+﻿using HMI.DataAccess.Repository;
 using SqlSugar;
 using System.Linq.Expressions;
 
-namespace desktop.Services.Base;
+namespace HMI.Services.Base;
 
 public class BaseService<T> : IBaseService<T> where T : class, new()
 {

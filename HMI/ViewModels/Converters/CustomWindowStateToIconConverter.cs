@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Data;
 
-namespace desktop.ViewModels.Converters;
+namespace HMI.ViewModels.Converters;
 
 public class CustomWindowStateToIconConverter : IValueConverter
 {

@@ -1,6 +1,6 @@
 ﻿using System.Windows.Input;
 
-namespace desktop.ViewModels;
+namespace HMI.ViewModels;
 
 public class RelayCommand : ICommand
 {

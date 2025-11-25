@@ -1,4 +1,4 @@
-﻿namespace desktop.Exntesions;
+﻿namespace HMI.Exntesions;
 
 public class DbConfig
 {

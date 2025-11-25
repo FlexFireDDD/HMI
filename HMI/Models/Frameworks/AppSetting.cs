@@ -1,8 +1,8 @@
-﻿using desktop.Exntesions;
-using desktop.Models.Base;
+﻿using HMI.Exntesions;
+using HMI.Models.Base;
 using SqlSugar;
 
-namespace desktop.Models.Frameworks;
+namespace HMI.Models.Frameworks;
 
 [SugarTable(nameof(AppSetting))]
 [DatabaseConfigId("Sys")]

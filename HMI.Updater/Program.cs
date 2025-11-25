@@ -1,7 +1,7 @@
 ﻿using System.Diagnostics;
 using System.IO.Compression;
 
-namespace updater;
+namespace HMI.Updater;
 
 public class Program
 {
@@ -17,7 +17,7 @@ public class Program
             {
                 ZipFile.ExtractToDirectory(updateZipPath, appDirectory, true);
                 File.Delete(updateZipPath);
-                Process.Start(Path.Combine(appDirectory, "desktop.exe"));
+                Process.Start(Path.Combine(appDirectory, "HMI.exe"));
             }
             catch (Exception ex)
             {

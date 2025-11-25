@@ -1,11 +1,11 @@
-﻿using desktop.Exntesions;
-using desktop.Views;
+﻿using HMI.Exntesions;
+using HMI.Views;
 using System.Collections.Concurrent;
 using System.Reflection;
 using System.Windows;
 using System.Windows.Controls;
 
-namespace desktop.ViewModels.Frameworks;
+namespace HMI.ViewModels.Frameworks;
 
 public class ViewModelViewSelector : DataTemplateSelector
 {

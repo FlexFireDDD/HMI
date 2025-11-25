@@ -1,25 +1,25 @@
-﻿using desktop.DataAccess.Repository;
-using desktop.DataAccess.UnitOfWork;
-using desktop.Exntesions;
-using desktop.Models.Base;
-using desktop.Services.Base;
-using desktop.Services.IServices.Businesses;
-using desktop.Services.IServices.Frameworks;
-using desktop.Services.ServiceImplements.Businesses;
-using desktop.Services.ServiceImplements.Frameworks;
-using desktop.ViewModels;
-using desktop.ViewModels.Businesses;
-using desktop.ViewModels.Frameworks;
-using desktop.Views;
-using desktop.Views.Businesses;
-using desktop.Views.Frameworks;
+﻿using HMI.DataAccess.Repository;
+using HMI.DataAccess.UnitOfWork;
+using HMI.Exntesions;
+using HMI.Models.Base;
+using HMI.Services.Base;
+using HMI.Services.IServices.Businesses;
+using HMI.Services.IServices.Frameworks;
+using HMI.Services.ServiceImplements.Businesses;
+using HMI.Services.ServiceImplements.Frameworks;
+using HMI.ViewModels;
+using HMI.ViewModels.Businesses;
+using HMI.ViewModels.Frameworks;
+using HMI.Views;
+using HMI.Views.Businesses;
+using HMI.Views.Frameworks;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Serilog;
 using System.Reflection;
 using System.Windows;
 
-namespace desktop;
+namespace HMI;
 
 /// <summary>
 /// Interaction logic for App.xaml

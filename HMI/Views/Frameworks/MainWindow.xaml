@@ -1,6 +1,6 @@
-﻿<Window x:Class="desktop.Views.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+﻿<Window x:Class="HMI.Views.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:hc="https://handyorg.github.io/handycontrol"
-        xmlns:behaviors="clr-namespace:desktop.Behaviors" xmlns:bvs="clr-namespace:desktop.Views.Businesses"
+        xmlns:behaviors="clr-namespace:HMI.Behaviors" xmlns:bvs="clr-namespace:HMI.Views.Businesses"
         Title="Contact Manager" WindowStartupLocation="CenterScreen" ResizeMode="CanResize" WindowState="Maximized"
         Background="White" WindowStyle="ThreeDBorderWindow">
 
@@ -41,7 +41,7 @@
                     <StackPanel Background="#E0E0E0">
                         <bvs:RoundedButton Margin="0 30" BorderBrush="Transparent" BorderThickness="0" Width="50"
                                 Height="50" Command="{Binding NavigateToLoginCommand}"
-                                BackgroundImage="pack://application:,,,/desktop;Component/Resources/Assets/Avatar.png" />
+                                BackgroundImage="pack://application:,,,/HMI;Component/Resources/Assets/Avatar.png" />
 
                         <hc:Divider LineStrokeThickness="2" LineStroke="{DynamicResource DarkOpacityBrush}"
                                 Margin="5 0 5 0" />

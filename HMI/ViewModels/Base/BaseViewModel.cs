@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel;
 using System.Runtime.CompilerServices;
 
-namespace desktop.ViewModels.Base;
+namespace HMI.ViewModels.Base;
 
 public class BaseViewModel : INotifyPropertyChanged
 {

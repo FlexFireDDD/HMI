@@ -1,6 +1,6 @@
-﻿using desktop.ViewModels.Base;
+﻿using HMI.ViewModels.Base;
 
-namespace desktop.Services.IServices.Frameworks;
+namespace HMI.Services.IServices.Frameworks;
 
 public interface INavigationService
 {

@@ -4,7 +4,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
 
-namespace desktop.Views.Businesses;
+namespace HMI.Views.Businesses;
 
 public partial class CustomDialog : Window
 {

@@ -1,11 +1,11 @@
-﻿using desktop.Exntesions;
-using desktop.Services.IServices.Frameworks;
-using desktop.ViewModels.Base;
-using desktop.ViewModels.Businesses;
+﻿using HMI.Exntesions;
+using HMI.Services.IServices.Frameworks;
+using HMI.ViewModels.Base;
+using HMI.ViewModels.Businesses;
 using HandyControl.Controls;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace desktop.ViewModels.Frameworks;
+namespace HMI.ViewModels.Frameworks;
 
 [Division(nameof(Frameworks))]
 public class MainViewModel : BaseViewModel

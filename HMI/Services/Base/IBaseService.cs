@@ -1,7 +1,7 @@
 ﻿using SqlSugar;
 using System.Linq.Expressions;
 
-namespace desktop.Services.Base;
+namespace HMI.Services.Base;
 
 public interface IBaseService<T> where T : class, new()
 {

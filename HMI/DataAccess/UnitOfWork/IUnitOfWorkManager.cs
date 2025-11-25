@@ -1,6 +1,6 @@
 ﻿using SqlSugar;
 
-namespace desktop.DataAccess.UnitOfWork;
+namespace HMI.DataAccess.UnitOfWork;
 
 public interface IUnitOfWorkManager
 {

@@ -1,7 +1,7 @@
-﻿using desktop.Exntesions;
+﻿using HMI.Exntesions;
 using SqlSugar;
 
-namespace desktop.Models.Base;
+namespace HMI.Models.Base;
 
 public class BaseEntity
 {

@@ -1,9 +1,9 @@
-﻿using desktop.DataAccess.Repository;
-using desktop.Models.Frameworks;
-using desktop.Services.Base;
-using desktop.Services.IServices.Frameworks;
+﻿using HMI.DataAccess.Repository;
+using HMI.Models.Frameworks;
+using HMI.Services.Base;
+using HMI.Services.IServices.Frameworks;
 
-namespace desktop.Services.ServiceImplements.Frameworks;
+namespace HMI.Services.ServiceImplements.Frameworks;
 
 public class LogService : BaseService<Log>, ILogService
 {

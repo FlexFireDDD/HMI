@@ -1,9 +1,9 @@
-﻿using desktop.Exntesions;
-using desktop.Models.Base;
+﻿using HMI.Exntesions;
+using HMI.Models.Base;
 using Microsoft.Identity.Client;
 using SqlSugar;
 
-namespace desktop.Models.Frameworks;
+namespace HMI.Models.Frameworks;
 
 [SugarTable("Log")]
 [DatabaseConfigId("Sys")]

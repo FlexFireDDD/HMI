@@ -1,4 +1,4 @@
-﻿namespace desktop.Exntesions;
+﻿namespace HMI.Exntesions;
 
 [AttributeUsage(AttributeTargets.Class, Inherited = false, AllowMultiple = false)]
 public class DatabaseConfigIdAttribute : Attribute

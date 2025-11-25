@@ -1,7 +1,7 @@
 ﻿using System.Collections.Concurrent;
 using SqlSugar;
 
-namespace desktop.DataAccess.UnitOfWork;
+namespace HMI.DataAccess.UnitOfWork;
 
 public class UnitOfWorkManager : IUnitOfWorkManager
 {

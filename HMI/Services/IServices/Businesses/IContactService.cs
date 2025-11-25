@@ -1,7 +1,7 @@
-﻿using desktop.Models;
-using desktop.Services.Base;
+﻿using HMI.Models;
+using HMI.Services.Base;
 
-namespace desktop.Services.IServices.Businesses;
+namespace HMI.Services.IServices.Businesses;
 
 public interface IContactService : IBaseService<Contact>
 {

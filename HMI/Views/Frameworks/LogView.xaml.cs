@@ -1,8 +1,8 @@
-﻿using desktop.ViewModels;
+﻿using HMI.ViewModels;
 using Microsoft.Extensions.DependencyInjection;
 using System.Windows.Controls;
 
-namespace desktop.Views.Frameworks;
+namespace HMI.Views.Frameworks;
 
 public partial class LogView : UserControl
 {

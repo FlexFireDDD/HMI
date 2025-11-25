@@ -1,7 +1,7 @@
 ﻿using System.Globalization;
 using System.Windows.Data;
 
-namespace desktop.ViewModels.Converters;
+namespace HMI.ViewModels.Converters;
 
 public class WidthConverter : IValueConverter
 {

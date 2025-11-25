@@ -1,13 +1,13 @@
-﻿using desktop.Exntesions;
-using desktop.Models.Frameworks;
-using desktop.Services.IServices.Frameworks;
-using desktop.ViewModels.Base;
+﻿using HMI.Exntesions;
+using HMI.Models.Frameworks;
+using HMI.Services.IServices.Frameworks;
+using HMI.ViewModels.Base;
 using HandyControl.Controls;
 using System.Collections.ObjectModel;
 using System.IO;
 using System.Text;
 
-namespace desktop.ViewModels;
+namespace HMI.ViewModels;
 
 [Division(nameof(Frameworks))]
 public class LogViewModel : BaseViewModel

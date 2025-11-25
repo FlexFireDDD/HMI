@@ -1,12 +1,12 @@
 ﻿using System.Collections.ObjectModel;
 using System.IO;
-using desktop.Exntesions;
-using desktop.Models;
-using desktop.Services.IServices.Businesses;
-using desktop.ViewModels.Base;
+using HMI.Exntesions;
+using HMI.Models;
+using HMI.Services.IServices.Businesses;
+using HMI.ViewModels.Base;
 using HandyControl.Controls;
 
-namespace desktop.ViewModels.Businesses;
+namespace HMI.ViewModels.Businesses;
 
 [Division(nameof(Businesses))]
 public class ContactListViewModel : BaseViewModel

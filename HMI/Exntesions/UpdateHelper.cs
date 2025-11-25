@@ -1,11 +1,11 @@
-﻿using desktop.Models;
+﻿using HMI.Models;
 using Microsoft.Extensions.Configuration;
 using System.Diagnostics;
 using System.IO;
 using System.Net.Http;
 using System.Net.Http.Json;
 
-namespace desktop.Exntesions;
+namespace HMI.Exntesions;
 
 public static class UpdateHelper
 {

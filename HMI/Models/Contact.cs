@@ -1,8 +1,8 @@
-﻿using desktop.Exntesions;
-using desktop.Models.Base;
+﻿using HMI.Exntesions;
+using HMI.Models.Base;
 using SqlSugar;
 
-namespace desktop.Models;
+namespace HMI.Models;
 
 [SugarTable("Contact")]
 [DatabaseConfigId("Test")]
